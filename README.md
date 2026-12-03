@@ -58,3 +58,12 @@ export OPENCUE_RUN_ANALYTICS=1
 
 Setting `OPENCUE_RUN_ANALYTICS=0` or `DO_NOT_TRACK=1` disables transmission.
 Never put an admin API key in a CLI environment or in published source.
+
+## Star History
+
+<a href="https://github.com/opencue/run-analytics/stargazers">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=opencue/run-analytics&amp;type=Date&amp;theme=dark">
+    <img alt="GitHub Star History for opencue/run-analytics" src="https://api.star-history.com/svg?repos=opencue/run-analytics&amp;type=Date">
+  </picture>
+</a>
